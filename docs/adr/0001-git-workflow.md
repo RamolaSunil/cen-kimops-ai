@@ -34,7 +34,7 @@ commit per change, with a clear message.
   stay visible only inside the closed PR.
 - A PR for a tiny change adds a little overhead. I accept this to build the
   habit.
-- After a squash, Git does not recognise the branch as merged, so deleting the
-  local branch needs `git branch -D`.
+- After a squash, Git cannot tell the branch was merged into `main`, so
+  deleting the local branch may print a warning, or need `git branch -D`.
 - The "no direct commits to main" rule depends on my discipline for now. It can
   be enforced later with branch protection rules on GitHub.
